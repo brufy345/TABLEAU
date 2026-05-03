@@ -1,0 +1,14 @@
+C:\Users\brufi\OneDrive\Documents\TABLEAU\bin\Debug\net10.0\TABLEAU.exe
+C:\Users\brufi\OneDrive\Documents\TABLEAU\bin\Debug\net10.0\TABLEAU.deps.json
+C:\Users\brufi\OneDrive\Documents\TABLEAU\bin\Debug\net10.0\TABLEAU.runtimeconfig.json
+C:\Users\brufi\OneDrive\Documents\TABLEAU\bin\Debug\net10.0\TABLEAU.dll
+C:\Users\brufi\OneDrive\Documents\TABLEAU\bin\Debug\net10.0\TABLEAU.pdb
+C:\Users\brufi\OneDrive\Documents\TABLEAU\obj\Debug\net10.0\TABLEAU.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brufi\OneDrive\Documents\TABLEAU\obj\Debug\net10.0\TABLEAU.AssemblyInfoInputs.cache
+C:\Users\brufi\OneDrive\Documents\TABLEAU\obj\Debug\net10.0\TABLEAU.AssemblyInfo.cs
+C:\Users\brufi\OneDrive\Documents\TABLEAU\obj\Debug\net10.0\TABLEAU.csproj.CoreCompileInputs.cache
+C:\Users\brufi\OneDrive\Documents\TABLEAU\obj\Debug\net10.0\TABLEAU.dll
+C:\Users\brufi\OneDrive\Documents\TABLEAU\obj\Debug\net10.0\refint\TABLEAU.dll
+C:\Users\brufi\OneDrive\Documents\TABLEAU\obj\Debug\net10.0\TABLEAU.pdb
+C:\Users\brufi\OneDrive\Documents\TABLEAU\obj\Debug\net10.0\TABLEAU.genruntimeconfig.cache
+C:\Users\brufi\OneDrive\Documents\TABLEAU\obj\Debug\net10.0\ref\TABLEAU.dll
